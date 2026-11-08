@@ -2,60 +2,83 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Sleeman Eketeh</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="Get in touch with Sleeman Eketeh by email, GitHub, or LinkedIn.">
+<meta name="theme-color" content="#07060C">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Sleeman Eketeh">
+<meta property="og:description" content="Building something interesting, or hiring? Get in touch.">
+<meta property="og:url" content="https://sleeman01.github.io/contact.html">
+<meta property="og:image" content="https://sleeman01.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sleeman01.github.io/contact.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js-intro');
+    setTimeout(function () { document.documentElement.classList.remove('js-intro'); }, 2500);
+  }
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<div class="aurora-bg" aria-hidden="true">
-  <div class="glow-top"></div>
-</div>
-
-<header>
-  <nav class="wrap">
-    <a class="logo" href="index.html">Sleeman<span>.dev</span></a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Primary">
+    <a class="logo" href="index.html" aria-label="Sleeman.dev — home">Sleeman<span>.dev</span></a>
     <ul class="navlinks">
       <li><a href="index.html">home</a></li>
       <li><a href="projects.html">projects</a></li>
-      <li><a href="contact.html" class="active">contact</a></li>
+      <li><a href="contact.html" aria-current="page">contact</a></li>
     </ul>
     <a href="contact.html" class="nav-cta">Contact Me</a>
   </nav>
 </header>
 
-<section class="contact-hero">
-  <div class="wrap">
-    <div class="page-eyebrow" data-hero-in><span class="spark">✦</span> get in touch</div>
-    <h1 class="contact-title" data-hero-in>Building something interesting, or hiring? I'd like to hear about it.</h1>
-    <p class="contact-sub" data-hero-in>The fastest way to reach me is email — I'm also on GitHub and LinkedIn.</p>
+<main id="main" tabindex="-1" class="contact-main">
+  <div class="page-stage page-stage--full" data-scene data-variant="ambient" data-shift="0.24" aria-hidden="true"></div>
 
-    <div class="contact-cards" data-hero-in>
-      <a class="contact-card" href="mailto:eketehsleeman1@gmail.com" data-magnetic>
-        <div class="contact-card-label">Email</div>
-        <div class="contact-card-value">eketehsleeman1@gmail.com</div>
-      </a>
-      <a class="contact-card" href="https://github.com/Sleeman01" target="_blank" rel="noopener" data-magnetic>
-        <div class="contact-card-label">GitHub</div>
-        <div class="contact-card-value">github.com/Sleeman01</div>
-      </a>
-      <a class="contact-card" href="https://www.linkedin.com/in/sleeman-eketeh/" target="_blank" rel="noopener" data-magnetic>
-        <div class="contact-card-label">LinkedIn</div>
-        <div class="contact-card-value">in/sleeman-eketeh</div>
-      </a>
+  <section class="contact-hero" aria-labelledby="contact-title">
+    <div class="wrap">
+      <p class="eyebrow" data-intro><span class="spark" aria-hidden="true">✦</span> get in touch</p>
+      <h1 id="contact-title" class="contact-title" data-split="intro">Building something interesting, or hiring? I'd like to hear about it.</h1>
+      <p class="contact-sub" data-intro>The fastest way to reach me is email — I'm also on GitHub and LinkedIn.</p>
+
+      <ul class="contact-list" role="list" data-intro>
+        <li class="contact-row">
+          <span class="contact-label">Email</span>
+          <a class="contact-value" href="mailto:eketehsleeman1@gmail.com">eketehsleeman1@gmail.com</a>
+          <button type="button" class="copy-btn" data-copy="eketehsleeman1@gmail.com">Copy</button>
+        </li>
+        <li class="contact-row">
+          <span class="contact-label">GitHub</span>
+          <a class="contact-value" href="https://github.com/Sleeman01" target="_blank" rel="noopener">github.com/Sleeman01 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="contact-row">
+          <span class="contact-label">LinkedIn</span>
+          <a class="contact-value" href="https://www.linkedin.com/in/sleeman-eketeh/" target="_blank" rel="noopener">in/sleeman-eketeh <span aria-hidden="true">↗</span></a>
+        </li>
+      </ul>
+      <p class="copy-status" role="status" aria-live="polite"></p>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<footer>
-  © <span id="year"></span> Sleeman Eketeh. Built with plain HTML/CSS, hosted free on GitHub Pages.
+<footer class="site-footer">
+  <div class="wrap">© <span data-year>2026</span> Sleeman Eketeh. Built with plain HTML, CSS &amp; Three.js, hosted free on GitHub Pages.</div>
 </footer>
 
-<script src="main.js"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
 </body>
 </html>
