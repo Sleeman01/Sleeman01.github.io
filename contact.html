@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact — Sleeman Eketeh</title>
 <meta name="description" content="Get in touch with Sleeman Eketeh by email, GitHub, or LinkedIn.">
 <meta name="theme-color" content="#07060C">
@@ -21,6 +21,13 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
 <script>
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-intro');
@@ -28,8 +35,12 @@
   }
 </script>
 </head>
-<body>
+<body class="page-contact">
 <a class="skip-link" href="#main">Skip to content</a>
+
+<div class="world" data-world data-preset="contact" aria-hidden="true">
+  <img class="world-poster" src="assets/world-contact.jpg" alt="" width="1600" height="1000" decoding="async">
+</div>
 
 <header class="site-header">
   <nav class="wrap nav" aria-label="Primary">
@@ -44,7 +55,6 @@
 </header>
 
 <main id="main" tabindex="-1" class="contact-main">
-  <div class="page-stage page-stage--full" data-scene data-variant="ambient" data-shift="0.24" aria-hidden="true"></div>
 
   <section class="contact-hero" aria-labelledby="contact-title">
     <div class="wrap">
