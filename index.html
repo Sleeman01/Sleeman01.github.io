@@ -1,245 +1,258 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sleeman Eketeh — Software & DevOps Engineer</title>
-<meta name="description" content="Sleeman Eketeh, software and DevOps engineer. AI agents, full-stack apps, backend systems, and the Kubernetes/Terraform infrastructure behind them.">
-<meta name="theme-color" content="#07060C">
-<meta name="color-scheme" content="dark">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sleeman Eketeh — Software & DevOps Engineer">
-<meta property="og:description" content="AI systems, full-stack apps, and the infrastructure behind them.">
-<meta property="og:url" content="https://sleeman01.github.io/">
-<meta property="og:image" content="https://sleeman01.github.io/assets/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://sleeman01.github.io/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script type="importmap">
-{ "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-} }
-</script>
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
-<script>
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.documentElement.classList.add('js-intro');
-    setTimeout(function () { document.documentElement.classList.remove('js-intro'); }, 2500);
-  }
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sleeman Eketeh — DevOps & Cloud Engineer</title>
+  <meta name="description" content="Sleeman Eketeh — DevOps & Cloud Engineer building and operating AI-powered systems on Kubernetes and AWS. Terraform, ArgoCD, Prometheus, FastAPI, Spring Boot, LangGraph, MCP.">
+  <meta name="theme-color" content="#05060b">
+  <meta property="og:title" content="Sleeman Eketeh — DevOps & Cloud Engineer">
+  <meta property="og:description" content="An orbital control plane run by AI agents. Step inside the portfolio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sleeman01.github.io/">
+  <meta property="og:image" content="https://sleeman01.github.io/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    } }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="page-journey">
-<a class="skip-link" href="#main">Skip to content</a>
+<body>
+  <a class="skip" href="#core">Skip to content</a>
 
-<div class="world" data-world aria-hidden="true">
-  <img class="world-poster" src="assets/world-poster.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
-</div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
 
-<header class="site-header">
-  <nav class="wrap nav" aria-label="Primary">
-    <a class="logo" href="index.html" aria-label="Sleeman.dev — home">Sleeman<span>.dev</span></a>
-    <ul class="navlinks">
-      <li><a href="index.html" aria-current="page">home</a></li>
-      <li><a href="projects.html">projects</a></li>
-      <li><a href="contact.html">contact</a></li>
-    </ul>
-    <a href="contact.html" class="nav-cta">Contact Me</a>
-  </nav>
-</header>
-
-<nav class="rail" aria-label="Page sections">
-  <ol>
-    <li><a href="#intro" data-rail="0"><span class="rail-num">01</span><span class="rail-label">Intro</span></a></li>
-    <li><a href="#work" data-rail="1"><span class="rail-num">02</span><span class="rail-label">Work</span></a></li>
-    <li><a href="#about" data-rail="2"><span class="rail-num">03</span><span class="rail-label">About</span></a></li>
-    <li><a href="#background" data-rail="3"><span class="rail-num">04</span><span class="rail-label">Path</span></a></li>
-    <li><a href="#reach" data-rail="4"><span class="rail-num">05</span><span class="rail-label">Contact</span></a></li>
-  </ol>
-</nav>
-
-<main id="main" tabindex="-1">
-
-<section id="intro" class="chapter chapter--intro" data-cam aria-labelledby="hero-title">
-  <div class="wrap">
-    <div class="col">
-      <p class="eyebrow" data-intro><span class="pulse" aria-hidden="true"></span> Software &amp; DevOps Engineer</p>
-      <h1 id="hero-title" class="hero-title" data-split="intro"><span class="hero-name">Sleeman Eketeh</span> <span class="hero-dash">—</span> building AI systems, full-stack apps, and the infrastructure behind them.</h1>
-      <p class="lede" data-intro>A portfolio of full-stack applications, backend systems, AI-powered tools, and cloud/DevOps infrastructure, developed across Python, Java, and JavaScript.</p>
-      <div class="actions" data-intro>
-        <a href="projects.html" class="btn btn-primary" data-magnetic>View projects <span aria-hidden="true">→</span></a>
-        <a href="https://github.com/Sleeman01" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="terminal" data-intro aria-label="status.sh terminal">
-        <div class="terminal-bar" aria-hidden="true">
-          <span class="tdot tdot--r"></span><span class="tdot tdot--y"></span><span class="tdot tdot--v"></span>
-          <span class="terminal-name">status.sh</span>
-        </div>
-        <div class="terminal-body">
-          <div class="line" data-term><span class="prompt">$</span> whoami</div>
-          <div class="line" data-term>Sleeman Eketeh — software &amp; DevOps engineer</div>
-          <div class="line" data-term><span class="prompt">$</span> ls ./projects</div>
-          <div class="line" data-term><span class="ok">✓</span> testscope-ai</div>
-          <div class="line" data-term><span class="ok">✓</span> polyai-vision-agent</div>
-          <div class="line" data-term><span class="ok">✓</span> issueflow-tdp2026 ...<span class="caret" aria-hidden="true"></span></div>
-        </div>
-      </div>
+  <!-- Boot sequence -->
+  <div id="boot" aria-hidden="true">
+    <div class="boot__inner">
+      <div class="boot__mark">SE<span>//</span>ORBIT</div>
+      <pre class="boot__log"></pre>
+      <div class="boot__bar"><i></i></div>
+      <div class="boot__skip">click or press any key to skip</div>
     </div>
   </div>
-  <div class="hero-foot wrap" data-intro>
-    <button type="button" class="ping-btn" data-ping><span class="ping-dot" aria-hidden="true"></span>Ping the cluster</button>
-    <span class="scroll-cue" aria-hidden="true">Scroll to fly through <span class="scroll-line"></span></span>
-  </div>
-</section>
 
-<section id="work" class="chapter" data-cam aria-labelledby="work-title">
-  <div class="wrap">
-    <div class="col">
-      <p class="kicker"><span class="kicker-num">02</span> Selected work</p>
-      <h2 id="work-title" class="chapter-title" data-split>Systems I've built, end to end.</h2>
-      <ul class="work-list" role="list">
-        <li class="work-row" data-reveal>
-          <span class="work-kind">AI Agent + Infra</span>
-          <h3 class="work-title"><a href="https://github.com/Sleeman01/testscope-ai" target="_blank" rel="noopener">TestScope AI</a></h3>
-          <p class="work-desc">An AI agent that reads a GitHub issue, extracts its acceptance criteria, and checks them against the repo's actual pytest tests.</p>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </li>
-        <li class="work-row" data-reveal>
-          <span class="work-kind">AI + Infra</span>
-          <h3 class="work-title"><a href="https://github.com/Sleeman01/PolyAiFursa" target="_blank" rel="noopener">PolyAI Vision Agent</a></h3>
-          <p class="work-desc">An AI vision assistant that edits images through natural-language chat, backed by YOLO object detection and an image-processing MCP server.</p>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </li>
-        <li class="work-row" data-reveal>
-          <span class="work-kind">Backend</span>
-          <h3 class="work-title"><a href="https://github.com/Sleeman01/issueflow-tdp2026" target="_blank" rel="noopener">IssueFlow</a></h3>
-          <p class="work-desc">A backend API for issue tracking, built with Spring Boot and PostgreSQL, with JWT authentication and Docker packaging.</p>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </li>
-      </ul>
-      <a href="projects.html" class="btn btn-ghost" data-reveal data-magnetic>All 7 projects <span aria-hidden="true">→</span></a>
+  <!-- Fixed HUD -->
+  <header class="hud" id="hud">
+    <a class="hud__brand" href="#core" aria-label="Sleeman Eketeh — back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><ellipse cx="16" cy="16" rx="14" ry="5.5"/></svg>
+      <span>SE<em>//</em>ORBIT</span>
+    </a>
+    <nav class="hud__nav" aria-label="Chapters">
+      <a href="#core" data-nav="0"><b>00</b><span>Core</span></a>
+      <a href="#signal" data-nav="1"><b>01</b><span>Signal</span></a>
+      <a href="#testscope" data-nav="2"><b>02</b><span>TestScope</span></a>
+      <a href="#polyai" data-nav="3"><b>03</b><span>PolyAI</span></a>
+      <a href="#build" data-nav="4"><b>04</b><span>Build</span></a>
+      <a href="#skills" data-nav="5"><b>05</b><span>Skills</span></a>
+      <a href="#trajectory" data-nav="6"><b>06</b><span>Path</span></a>
+      <a href="#transmit" data-nav="7"><b>07</b><span>Contact</span></a>
+    </nav>
+    <div class="hud__right">
+      <span class="hud__status"><i></i><span id="hud-status">all systems nominal</span></span>
+      <button class="hud__term" type="button" id="term-toggle" aria-controls="terminal" aria-expanded="false">
+        <span aria-hidden="true">&gt;_</span><span class="hud__term-label">terminal</span><kbd>~</kbd>
+      </button>
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="about" class="chapter" data-cam aria-labelledby="about-title">
-  <div class="wrap">
-    <div class="col">
-      <p class="kicker"><span class="kicker-num">03</span> About</p>
-      <h2 id="about-title" class="chapter-title" data-split>From the agent down to the cluster it runs on.</h2>
-      <div class="about-copy" data-reveal>
-        <p>Software &amp; DevOps engineer with experience building complete, production-oriented systems — from full-stack web applications to backend APIs, AI-powered tools, and the cloud infrastructure they run on. Work spans Java/Spring Boot backends, React/Node full-stack applications, Python-based AI tooling, and Kubernetes/Terraform-based infrastructure.</p>
-        <p>B.Sc. in Information Systems from the University of Haifa, graduating with distinction (GPA 87). Also completed a 320-hour DevOps &amp; AI Ops Engineering Bootcamp at Fursa NGO, covering cloud infrastructure, CI/CD, containers, Kubernetes, Infrastructure as Code, and AI operations including RAG pipelines, vector databases, and agent orchestration.</p>
-      </div>
-      <figure class="focus-card" data-reveal>
-        <img src="Service-robots-1.jpg" alt="A white service robot with glowing eyes waving hello" width="1090" height="623" loading="lazy" decoding="async">
-        <figcaption>Current focus: <strong>TestScope AI</strong>, an agent that verifies code against its own requirements, combining LangGraph, MCP servers, and a Kubernetes/Terraform deployment.</figcaption>
-      </figure>
-      <div class="stack" aria-label="Tech stack">
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">Languages</h3>
-          <ul class="stack-tags" role="list"><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li></ul>
-        </div>
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">Backend</h3>
-          <ul class="stack-tags" role="list"><li>Spring Boot</li><li>Node.js / Express</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLite</li></ul>
-        </div>
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">Frontend / Mobile</h3>
-          <ul class="stack-tags" role="list"><li>React</li><li>Capacitor</li></ul>
-        </div>
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">AI / Agents</h3>
-          <ul class="stack-tags" role="list"><li>LangGraph</li><li>LangChain</li><li>MCP</li></ul>
-        </div>
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">Infra / DevOps</h3>
-          <ul class="stack-tags" role="list"><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>Ansible</li><li>Helm</li><li>ArgoCD</li><li>Jenkins</li><li>AWS</li></ul>
-        </div>
-        <div class="stack-group" data-reveal>
-          <h3 class="stack-cat">Monitoring</h3>
-          <ul class="stack-tags" role="list"><li>Prometheus</li><li>Grafana</li><li>Kibana</li><li>Elasticsearch</li></ul>
+  <aside class="telemetry" aria-hidden="true">
+    <div><span>HAIFA</span><b id="t-clock">--:--:--</b></div>
+    <div><span>AGENTS</span><b id="t-agents">--</b></div>
+    <div><span>PACKETS</span><b id="t-packets">0</b></div>
+    <div><span>FPS</span><b id="t-fps">--</b></div>
+  </aside>
+  <div class="rail" aria-hidden="true"><i id="rail-fill"></i></div>
+  <div class="agent-say" id="agent-say" aria-live="polite"></div>
+
+  <main id="story">
+    <!-- 00 CORE -->
+    <section class="chapter chapter--core" id="core" data-chapter="0">
+      <div class="chapter__body">
+        <p class="eyebrow"><span class="dot dot--mint"></span>uplink established · open to roles</p>
+        <h1 class="hero-title">
+          <span class="line">Sleeman</span>
+          <span class="line line--accent">Eketeh</span>
+        </h1>
+        <p class="hero-role">DevOps &amp; Cloud Engineer <span>/</span> AI-Ops <span>/</span> Backend</p>
+        <p class="lede">I build, ship and operate AI-powered systems — containerized, on Kubernetes, on AWS, observable end to end. The robots you see are running this place.</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#testscope">Enter the orbit <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="assets/Sleeman_Eketeh_CV.pdf" download>Download CV</a>
+          <button class="btn btn--ghost" type="button" data-open-terminal>Open terminal <kbd>~</kbd></button>
         </div>
       </div>
-      <a href="projects.html" class="btn btn-ghost" data-reveal data-magnetic>See all projects <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
+      <div class="scroll-cue" aria-hidden="true"><span></span>scroll to fly</div>
+    </section>
 
-<section id="background" class="chapter" data-cam aria-labelledby="background-title">
-  <div class="wrap">
-    <div class="col">
-      <p class="kicker"><span class="kicker-num">04</span> Path</p>
-      <h2 id="background-title" class="chapter-title" data-split>Education &amp; Experience</h2>
-      <div class="timeline-grid">
-        <div>
-          <h3 class="timeline-label">Education</h3>
-          <ol class="timeline" role="list">
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">B.Sc. Information Systems — University of Haifa</h4>
-              <p class="timeline-org">2023–2026 · Graduated with distinction, GPA 87</p>
-            </li>
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">DevOps &amp; AI Ops Bootcamp — Fursa NGO</h4>
-              <p class="timeline-org">2026 · Cloud, Kubernetes, CI/CD, AI Ops</p>
-            </li>
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">AWS re/Start &amp; IBM Python Data Science and AI</h4>
-              <p class="timeline-org">Certificates — Amazon &amp; IBM</p>
-            </li>
-          </ol>
+    <!-- 01 SIGNAL -->
+    <section class="chapter chapter--right" id="signal" data-chapter="1">
+      <div class="chapter__body panel">
+        <p class="eyebrow"><b>01</b> signal · who is operating this</p>
+        <h2>Engineer. Builder.<br>Teacher.</h2>
+        <p>I'm a DevOps &amp; Cloud engineer and B.Sc. Information Systems graduate from the University of Haifa. I take AI-powered applications from a laptop to production — Terraform for the infrastructure, Kubernetes and ArgoCD for delivery, Prometheus, Grafana and Loki for seeing what's happening.</p>
+        <p>I also write the services I deploy: Python with FastAPI, Java with Spring Boot, React and Node on the front. And after 6+ years of teaching, I can explain all of it clearly.</p>
+        <dl class="stats">
+          <div><dt>GPA</dt><dd data-count="87">87</dd><small>B.Sc. Information Systems</small></div>
+          <div><dt>Bootcamp</dt><dd><span data-count="320">320</span><sub>h</sub></dd><small>DevOps &amp; AI-Ops · Fursa</small></div>
+          <div><dt>Teaching</dt><dd><span data-count="6">6</span><sub>+ yrs</sub></dd><small>lecturer &amp; mentor</small></div>
+          <div><dt>Languages</dt><dd data-count="3">3</dd><small>Hebrew · Arabic · English</small></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 02 TESTSCOPE -->
+    <section class="chapter chapter--left" id="testscope" data-chapter="2">
+      <article class="chapter__body panel project" aria-labelledby="p-testscope">
+        <p class="eyebrow"><b>02</b> flagship station · <span class="c-violet">ai agent</span></p>
+        <h2 id="p-testscope">TestScope AI</h2>
+        <p class="project__tag">Reads a GitHub issue, reads your pytest suite, tells you what isn't tested.</p>
+        <p>Give it a repo and an issue number. A <strong>LangGraph agent</strong> pulls the acceptance criteria, analyzes the existing tests through a custom <strong>MCP server</strong> and the GitHub MCP server, and returns a coverage matrix with missing-test recommendations. If you approve, it files a GitHub issue for the gaps.</p>
+        <figure class="arch" data-arch="testscope"><figcaption>Request path: UI → API → queue → agent → MCP tools</figcaption></figure>
+        <ul class="facts">
+          <li>Jobs are queued on <b>SQS</b> and consumed by a separate worker</li>
+          <li>Self-managed <b>Kubernetes</b> on AWS, provisioned with <b>Terraform</b></li>
+          <li><b>GitHub Actions</b> CI/CD · <b>Prometheus / Grafana / Loki</b></li>
+        </ul>
+        <ul class="tags"><li>Python</li><li>LangGraph</li><li>MCP</li><li>FastAPI</li><li>React</li><li>AWS</li><li>Kubernetes</li><li>Terraform</li></ul>
+        <a class="btn btn--sm" href="https://github.com/Sleeman01/testscope-ai" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <!-- 03 POLYAI -->
+    <section class="chapter chapter--right" id="polyai" data-chapter="3">
+      <article class="chapter__body panel project" aria-labelledby="p-polyai">
+        <p class="eyebrow"><b>03</b> flagship station · <span class="c-violet">vision agent</span></p>
+        <h2 id="p-polyai">PolyAI Vision Agent</h2>
+        <p class="project__tag">“Blur the second dog.” Image editing through plain-language chat.</p>
+        <p>A <strong>ReAct agent</strong> (FastAPI + LangChain) decides which tools to call. <strong>YOLO</strong> finds the objects and labels them left to right, and an <strong>MCP server</strong> does the actual rotate, flip, blur, crop, resize or noise. It runs as four microservices.</p>
+        <figure class="arch" data-arch="polyai"><figcaption>Four services: chat UI, agent, detector, image-tool MCP</figcaption></figure>
+        <ul class="facts">
+          <li>Two deployment paths: <b>Docker Compose on EC2</b> and <b>self-managed Kubernetes</b></li>
+          <li><b>ArgoCD GitOps</b> delivery · <b>Terraform</b> infrastructure</li>
+          <li><b>Prometheus + Grafana</b> metrics · <b>Fluent Bit</b> logs shipped to S3</li>
+        </ul>
+        <ul class="tags"><li>FastAPI</li><li>LangChain</li><li>YOLO</li><li>MCP</li><li>Next.js</li><li>Docker</li><li>Kubernetes</li><li>ArgoCD</li></ul>
+        <a class="btn btn--sm" href="https://github.com/Sleeman01/PolyAiFursa" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <!-- 04 BUILD -->
+    <section class="chapter chapter--wide" id="build" data-chapter="4">
+      <div class="chapter__body">
+        <div class="section-head">
+          <p class="eyebrow"><b>04</b> build sector · backend &amp; full-stack</p>
+          <h2>I write the services, too.</h2>
         </div>
-        <div>
-          <h3 class="timeline-label">Experience</h3>
-          <ol class="timeline" role="list">
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">Computer Teacher — Catholic School</h4>
-              <p class="timeline-org">2025 – Present</p>
-            </li>
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">Psychometry Lecturer — Infinity Company</h4>
-              <p class="timeline-org">2020 – Present</p>
-            </li>
-            <li class="timeline-item" data-reveal>
-              <h4 class="timeline-title">Mentor — Alpha Omega Academy &amp; University of Haifa</h4>
-              <p class="timeline-org">2025 – Present</p>
-            </li>
-          </ol>
+        <div class="build-grid">
+          <article class="panel project project--card" aria-labelledby="p-issueflow">
+            <p class="eyebrow"><span class="c-mint">java · spring boot</span></p>
+            <h3 id="p-issueflow">IssueFlow</h3>
+            <p class="project__tag">A production-shaped REST backend for projects, tickets and comments.</p>
+            <p>JWT security, PostgreSQL via JPA/Hibernate, optimistic locking, soft delete, audit logging, @mentions, attachments, CSV import/export, least-loaded auto-assignment and a cron job that escalates overdue tickets.</p>
+            <figure class="arch arch--sm" data-arch="issueflow"></figure>
+            <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>Docker</li></ul>
+            <a class="btn btn--sm" href="https://github.com/Sleeman01/issueflow-tdp2026" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="panel project project--card" aria-labelledby="p-resume">
+            <p class="eyebrow"><span class="c-violet">llm · react · node</span></p>
+            <h3 id="p-resume">AI Resume Analyzer</h3>
+            <p class="project__tag">Drop in a PDF résumé, get a score, an ATS check and concrete fixes.</p>
+            <p>An Express back end extracts the PDF text and asks an OpenAI model for an overall score, ATS compatibility, section-by-section feedback and a keyword analysis. The React + Vite front end presents the results.</p>
+            <figure class="arch arch--sm" data-arch="resume"></figure>
+            <ul class="tags"><li>React</li><li>Express</li><li>OpenAI API</li><li>Tailwind</li></ul>
+            <a class="btn btn--sm" href="https://github.com/Sleeman01/resume-ai-analyzer" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <ul class="satellites" aria-label="More projects">
+          <li><a href="https://github.com/Sleeman01/MyTalkApp" target="_blank" rel="noopener"><b>MyTalk</b><span>Real-time chat · React + Socket.io, rooms, typing, presence</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Sleeman01/flashcardQuizzy" target="_blank" rel="noopener"><b>Flashcard Quizzy</b><span>Full-stack · Express + SQLite, JWT + bcrypt auth</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Sleeman01/fullstack-todo" target="_blank" rel="noopener"><b>Get It Done</b><span>React + Express todo · Capacitor Android build</span><i aria-hidden="true">↗</i></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05 SKILLS -->
+    <section class="chapter chapter--left" id="skills" data-chapter="5">
+      <div class="chapter__body panel">
+        <p class="eyebrow"><b>05</b> constellations · toolchain</p>
+        <h2>Every star is a tool I've shipped with.</h2>
+        <div class="skills" id="skill-list">
+          <div class="skill" data-skill="cloud"><h3><i class="dot dot--mint"></i>Cloud · AWS</h3><p>EC2 · VPC · IAM · S3 · SQS · DynamoDB · Lambda · Auto Scaling · Elastic IP</p></div>
+          <div class="skill" data-skill="devops"><h3><i class="dot dot--mint"></i>DevOps &amp; IaC</h3><p>Docker · Kubernetes (kubeadm) · Helm · ArgoCD · Terraform · Ansible · GitHub Actions · Jenkins · Nginx Ingress</p></div>
+          <div class="skill" data-skill="obs"><h3><i class="dot dot--amber"></i>Observability</h3><p>Prometheus · Grafana · Loki · Fluent Bit · Elasticsearch · Kibana</p></div>
+          <div class="skill" data-skill="ai"><h3><i class="dot dot--violet"></i>AI &amp; LLMOps</h3><p>LLM agents · LangGraph · LangChain · MCP · RAG · Prompt engineering · Claude API · OpenAI API · YOLO</p></div>
+          <div class="skill" data-skill="code"><h3><i class="dot dot--violet"></i>Code</h3><p>Python · Java · C · SQL · JavaScript · Bash · FastAPI · Spring Boot · React · Node.js · Express</p></div>
+          <div class="skill" data-skill="systems"><h3><i class="dot dot--amber"></i>Data &amp; Systems</h3><p>PostgreSQL · SQLite · DynamoDB · Linux (Ubuntu, Amazon Linux) · TCP/IP · DNS · Load balancers · SSH bastions · Git</p></div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="reach" class="chapter chapter--cta" data-cam aria-labelledby="cta-title">
-  <div class="wrap">
-    <div class="col">
-      <p class="kicker"><span class="kicker-num">05</span> Contact</p>
-      <h2 id="cta-title" class="cta-title" data-split>Building something interesting, or hiring? I'd like to hear about it.</h2>
-      <p class="lede" data-reveal>The fastest way to reach me is email — I'm also on GitHub and LinkedIn.</p>
-      <div class="actions" data-reveal>
-        <a href="mailto:eketehsleeman1@gmail.com" class="btn btn-primary" data-magnetic>Email me</a>
-        <a href="contact.html" class="btn btn-ghost" data-magnetic>All contact options <span aria-hidden="true">→</span></a>
+    <!-- 06 TRAJECTORY -->
+    <section class="chapter chapter--right" id="trajectory" data-chapter="6">
+      <div class="chapter__body panel">
+        <p class="eyebrow"><b>06</b> trajectory · flight log</p>
+        <h2>The path so far.</h2>
+        <ol class="log">
+          <li><time>2026</time><div><b>DevOps &amp; AI-Ops Engineering Bootcamp</b><span>Fursa NGO · 320 academic hours</span><p>Linux, networking, AWS, CI/CD, Docker, Kubernetes, Terraform, monitoring &amp; logging, model serving, RAG and AI agents.</p></div></li>
+          <li><time>2023–26</time><div><b>B.Sc. Information Systems · GPA 87</b><span>University of Haifa</span><p>Networking 97 · Databases/SQL 94 · Data Structures &amp; Algorithms 92 · OOP Java 90.</p></div></li>
+          <li><time>2025–26</time><div><b>Computer Teacher</b><span>Catholic School</span><p>Hands-on Word and Excel lessons.</p></div></li>
+          <li><time>2025–26</time><div><b>Mentor</b><span>Alpha Omega Academy · University of Haifa</span><p>Taught high-school students C programming; academic mentor to first-year students.</p></div></li>
+          <li><time>2020–now</time><div><b>Psychometric Exam Lecturer</b><span>Infinity</span><p>Entrance-exam prep lectures for diverse student groups.</p></div></li>
+        </ol>
+        <div class="certs">
+          <a href="https://www.credly.com/badges/7838017c-517b-4a36-b10b-4aef34a69b2b/public_url" target="_blank" rel="noopener"><small>certified · amazon</small><b>AWS re/Start Graduate</b><i aria-hidden="true">↗</i></a>
+          <a href="https://www.credly.com/badges/2288fe7e-c45f-4828-85e5-bc27a9daf101" target="_blank" rel="noopener"><small>certified · ibm</small><b>Python for Data Science &amp; AI</b><i aria-hidden="true">↗</i></a>
+        </div>
       </div>
+    </section>
+
+    <!-- 07 TRANSMIT -->
+    <section class="chapter chapter--center" id="transmit" data-chapter="7">
+      <div class="chapter__body">
+        <p class="eyebrow"><b>07</b> transmit · open channel</p>
+        <h2 class="transmit-title">Let's build<br>something that <em>stays up.</em></h2>
+        <p class="lede">I'm looking for DevOps, Cloud and AI-Ops roles, and for backend teams that ship. I'm based in Haifa and fluent in Hebrew, Arabic and English.</p>
+        <a class="transmit-mail" href="mailto:eketehsleeman1@gmail.com">eketehsleeman1@gmail.com</a>
+        <div class="cta-row cta-row--center">
+          <a class="btn btn--primary" href="mailto:eketehsleeman1@gmail.com">Send a transmission</a>
+          <a class="btn" href="https://www.linkedin.com/in/sleeman-eketeh/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="https://github.com/Sleeman01" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="assets/Sleeman_Eketeh_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <footer class="foot">
+        <span>© 2026 Sleeman Eketeh</span>
+        <span>Hand-built with Three.js · no templates · Haifa</span>
+        <span>psst — press <kbd>~</kbd></span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Terminal -->
+  <div class="terminal" id="terminal" role="dialog" aria-modal="false" aria-label="Interactive terminal" hidden>
+    <div class="terminal__bar">
+      <span class="terminal__dots"><i></i><i></i><i></i></span>
+      <span>sleeman@orbit:~ — zsh</span>
+      <button type="button" class="terminal__close" aria-label="Close terminal">×</button>
     </div>
+    <div class="terminal__out" id="term-out" aria-live="polite"></div>
+    <form class="terminal__in" id="term-form" autocomplete="off">
+      <label for="term-input"><span class="c-mint">sleeman@orbit</span>:<span class="c-violet">~</span>$</label>
+      <input id="term-input" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command">
+    </form>
   </div>
-</section>
 
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">© <span data-year>2026</span> Sleeman Eketeh. Built with plain HTML, CSS &amp; Three.js, hosted free on GitHub Pages.</div>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="main.js" defer></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

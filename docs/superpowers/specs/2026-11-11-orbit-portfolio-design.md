@@ -51,8 +51,8 @@ kubectl describe <project>, open <project>, skills, cv, contact, clear, history,
 plus easter eggs (e.g. `sudo hire sleeman`). Reads from the shared data module.
 
 ## Architecture
-Static GitHub Pages site, no build step. Three.js (pinned, CDN via import map), GSAP +
-ScrollTrigger, Lenis.
+Static GitHub Pages site, no build step. Three.js 0.160.0 (pinned, CDN via import map).
+Native scroll drives a damped scroll conductor; GSAP/Lenis were dropped as unnecessary.
 - `index.html` — all content as semantic HTML (SEO, a11y, no-JS readable).
 - `css/` — tokens + layout + components.
 - `js/data/portfolio.js` — single content source (page enhancements + terminal).
