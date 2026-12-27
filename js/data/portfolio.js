@@ -4,8 +4,8 @@
 export const profile = {
   name: 'Sleeman Eketeh',
   handle: 'sleeman',
-  title: 'DevOps & Cloud Engineer',
-  focus: 'AI-Ops · Kubernetes · AWS',
+  title: 'Junior Cloud Engineer at Genpact',
+  focus: 'Azure SQL · AI Agents · DevOps',
   location: 'Haifa, Israel',
   timezone: 'Asia/Jerusalem',
   email: 'eketehsleeman1@gmail.com',
@@ -13,10 +13,10 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sleeman-eketeh/',
   cv: 'assets/Sleeman_Eketeh_CV.pdf',
   summary:
-    'DevOps & Cloud Engineer and B.Sc. Information Systems graduate (GPA 87). I build, deploy and operate ' +
-    'containerized, AI-powered applications on AWS: Kubernetes, Terraform, Docker, GitHub Actions CI/CD, ' +
+    'Junior Cloud Engineer at Genpact and B.Sc. Information Systems graduate (GPA 87). I manage Azure SQL Managed Instances ' +
+    'and build AI agents, and I deploy and operate containerized, AI-powered applications on AWS: Kubernetes, Terraform, Docker, GitHub Actions CI/CD, ' +
     'ArgoCD GitOps and Prometheus/Grafana observability, with backend services in Python (FastAPI) and Java (Spring Boot).',
-  languages: ['Hebrew (native)', 'Arabic (native)', 'English (fluent)'],
+  languages: ['Hebrew (fluent)', 'Arabic (native)', 'English (fluent)'],
 };
 
 export const projects = [
@@ -145,7 +145,7 @@ export const projects = [
 ];
 
 export const skills = [
-  { id: 'cloud', label: 'Cloud · AWS', color: 'mint', items: ['EC2', 'VPC', 'IAM', 'S3', 'SQS', 'DynamoDB', 'Lambda', 'Auto Scaling', 'Elastic IP'] },
+  { id: 'cloud', label: 'Cloud · Azure & AWS', color: 'mint', items: ['Azure SQL MI', 'SQL Server', 'EC2', 'VPC', 'IAM', 'S3', 'SQS', 'DynamoDB', 'Lambda', 'Auto Scaling', 'Elastic IP'] },
   { id: 'devops', label: 'DevOps & IaC', color: 'mint', items: ['Docker', 'Kubernetes', 'Helm', 'ArgoCD', 'Terraform', 'Ansible', 'GitHub Actions', 'Jenkins', 'Nginx Ingress'] },
   { id: 'obs', label: 'Observability', color: 'amber', items: ['Prometheus', 'Grafana', 'Loki', 'Fluent Bit', 'Elasticsearch', 'Kibana'] },
   { id: 'ai', label: 'AI & LLMOps', color: 'violet', items: ['LLM Agents', 'LangGraph', 'LangChain', 'MCP', 'RAG', 'Prompt Eng.', 'Claude API', 'OpenAI API', 'YOLO'] },
@@ -154,11 +154,12 @@ export const skills = [
 ];
 
 export const timeline = [
-  { when: '2020 — now', what: 'Psychometric Exam Lecturer', where: 'Infinity', note: 'Entrance-exam prep lectures for diverse student groups.' },
+  { when: '2020 — 2026', what: 'Psychometric Exam Lecturer', where: 'Infinity', note: 'Entrance-exam prep lectures for diverse student groups.' },
   { when: '2023 — 2026', what: 'B.Sc. Information Systems · GPA 87', where: 'University of Haifa', note: 'Networking 97 · Databases/SQL 94 · Data Structures & Algorithms 92 · OOP Java 90.' },
   { when: '2025 — 2026', what: 'Computer Teacher', where: 'Catholic School', note: 'Hands-on Word and Excel lessons.' },
   { when: '2025 — 2026', what: 'Mentor', where: 'Alpha Omega Academy · University of Haifa', note: 'Taught high-schoolers C; supported first-year students.' },
   { when: '2026', what: 'DevOps & AI-Ops Engineering Bootcamp', where: 'Fursa NGO · 320 h', note: 'Linux, networking, AWS, CI/CD, Docker, Kubernetes, Terraform, monitoring, model serving, RAG, agents.' },
+  { when: '2026 — now', what: 'Junior Cloud Engineer', where: 'Genpact', note: 'Azure SQL Managed Instances, Grafana alerting, and AI agents for cloud and database operations.' },
 ];
 
 export const certs = [
